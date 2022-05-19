@@ -1,1 +1,1 @@
-Discord.gg/DFoUA
+https://discord.gg/dfoua
